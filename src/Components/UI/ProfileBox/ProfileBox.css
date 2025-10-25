@@ -1,0 +1,109 @@
+.profile-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.profile-box:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.user-inner-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  border: 1px solid #353535;
+  border-radius: 100px;
+  color: #e2e8f0;
+  transition: all 0.3s ease;
+  padding: 2px;
+  background-color: #171717;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* This makes it a perfect circle */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: white;
+  font-size: 18px;
+  border: 2px solid #4a5568;
+  transition: all 0.3s ease;
+}
+
+.profile-box:hover .avatar {
+  border-color: #bbbbbb;
+  transform: scale(1.05);
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #f7fafc;
+  
+}
+
+.profile-email {
+  font-size: 10px;
+  color: #a0aec0;
+  padding-right: 10px;
+}
+
+.logout-button {
+  padding: 5px 12px;
+  border-radius: 100px;
+  background: #353535;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: relative;
+  font-size: 10px;
+}
+
+.logout-button:hover {
+  background: #e53e3e;
+  transform: scale(1.1);
+}
+
+.logout-button::after {
+   /* Logout arrow icon */
+  color: #a0aec0;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover::after {
+  color: white;
+  transform: translateX(2px);
+}
+
+/* Optional: Add a tooltip for logout button */
+.logout-button:hover::before {
+
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1a202c;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+}

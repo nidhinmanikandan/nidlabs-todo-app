@@ -1,0 +1,104 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  background: rgb(0, 0, 0);
+  min-height: 90vh;
+}
+
+.hero-content {
+  max-width: 100%;
+
+}
+
+.hero-content h1 {
+  
+  font-size:6vw;
+  margin-bottom: 20px;
+  color: #ffffff;
+
+}
+
+.hero-content p {
+  padding-left: 100px 50%;
+  padding-right: 100px 50%;
+  
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #8b8b8b;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;justify-content: center;
+
+}
+
+.cta-btn1 {
+  padding: 12px 25px;
+  background: #ffffff;
+  color: #000000;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn1:hover {
+  background: #c9c9c9;
+  transform: scale(1.05);
+}
+
+.secondary-btn {
+  padding: 12px 25px;
+  background: #000000;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: #c9c9c9;
+  color: #000000;
+  border: 1.5px solid #000000;
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 5%;
+    padding-top: 25%;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-content h1{
+    font-size: 7vh;
+  }
+
+  
+}

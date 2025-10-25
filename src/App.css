@@ -1,0 +1,20 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+
+/* Remove scrollbar for the entire page */
+body, html {
+  overflow: hidden;
+}
+
+/* If you only want to remove horizontal scroll */
+body, html {
+  overflow-x: hidden;
+}
+
+/* If you only want to remove vertical scroll */
+body, html {
+  overflow-y: hidden;
+}

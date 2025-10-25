@@ -1,0 +1,116 @@
+/* Navbar Container */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #000000;
+  color: rgb(255, 255, 255);
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: rgb(131, 131, 131);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: small;
+}
+
+.nav-links a:hover {
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease-in-out
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: rgb(255, 255, 255);
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #2a2a2a;
+    border-radius: 16px;
+    flex-direction: column;
+    width: 200px;
+    text-align: center;
+    display: none;
+    padding: 10px;
+  }
+
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+    color: white;
+    
+  }
+  .options{
+    display: flex;
+    align-items: center;
+    gap:16px;
+  }
+  
+
+  
+}
+
+
+
+.cta-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  background: #ffffff;
+  color: #000000;
+  font-weight: bold;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #ffffff;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.login-link{
+  text-decoration: none;
+}
+

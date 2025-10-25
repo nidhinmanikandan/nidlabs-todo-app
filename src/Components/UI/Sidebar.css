@@ -1,0 +1,64 @@
+.sidebar-content {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  background-color: #111;
+  overflow-y: auto;
+  border-right: 1px solid #222;
+}
+
+.search-bar-box{
+  margin-top: 20px;
+}
+
+
+.navigation-menu {
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+
+.tasks, .categories, .calender, .settings {
+  padding: 12px 16px;
+  background: #111;
+  border-bottom: 1px solid #333333;
+  display: flex;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+/* Hover Effects */
+.tasks:hover, .categories:hover, .calender:hover, .settings:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+
+/* Active/Selected State */
+.tasks.active, .categories.active, .calender.active, .settings.active {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+.side-head{
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.search-bar-box{
+  padding:0 10px ;
+}
+
+.essentials-head{
+  padding: 16px;
+  opacity: 50%;
+  font-weight: 300;
+  font-size: small;
+}
